@@ -1,6 +1,8 @@
 # 🚀 Agente WhatsApp Enterprise — Arquitetura de Produção
 
 > O template mais completo da coleção: agente de IA para WhatsApp com **dual API** (Meta Oficial + Evolution API), gestão de leads, transcrição de áudio, RAG, memória persistente em PostgreSQL, buffer em Redis, escalonamento humano e integração com **MCP Tools** — pronto para produção em escala.
+>
+> Feito a partir de aula da Hashtag Treinamentos, com adaptações minhas.
 
 [![n8n](https://img.shields.io/badge/n8n-workflow-orange?logo=n8n)](https://n8n.io)
 [![OpenRouter](https://img.shields.io/badge/OpenRouter-multi--LLM-6366f1)](https://openrouter.ai)
@@ -250,6 +252,8 @@ No nó **AI Agent**, edite o `System Message` com:
 # 🚀 Enterprise WhatsApp Agent — Production Architecture
 
 > The most complete template in the collection: an AI agent for WhatsApp with **dual API** (Official Meta + Evolution API), lead management, audio transcription, RAG, persistent memory in PostgreSQL, Redis buffer, human escalation and **MCP Tools** integration — production-ready at scale.
+>
+> Built from a Hashtag Treinamentos class, with my own adaptations.
 
 ## 📌 What this system does
 
